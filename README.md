@@ -39,3 +39,16 @@ Source: P. Cortez & A. Silva (2008), UCI Machine Learning Repository.
 ## Notebook
 
 [`notebooks/student_performance_eda.ipynb`](notebooks/student_performance_eda.ipynb) covers loading, exploring and cleaning the data, descriptive statistics, visualizations and key findings. The charts are saved in `images/`.
+
+### Iris (Part G – advanced challenge)
+
+[`notebooks/iris_eda.ipynb`](notebooks/iris_eda.ipynb) contains the full EDA of the Iris dataset (`data/iris.csv`; cleaned copy in `data/iris_clean.csv`). The charts are saved in `images/iris/`.
+
+## Report
+
+[`reports/Task1_EDA_Report.pdf`](reports/Task1_EDA_Report.pdf) summarises the EDA findings for both datasets.
+To rebuild it after re-running the notebooks:
+
+```bash
+python src/build_report.py
+```

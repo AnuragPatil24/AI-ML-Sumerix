@@ -1,54 +1,63 @@
-# AI-ML-Internship
+# AI/ML Internship
 
-Task 1: AI/ML development environment setup, Python foundations and data exploration.
+Work for the Artificial Intelligence & Machine Learning internship. Each task has its own folder. All tasks share one Python environment.
 
-## Project structure
+## Tasks
+
+| Task | Topic | Status |
+|---|---|---|
+| [Task 1](task1/) | Environment setup, Python foundations and exploratory data analysis | Complete |
+| Task 2 | Machine learning fundamentals: preprocessing, feature engineering, baseline models | Not started |
+
+## Repository structure
 
 ```
 AI-ML-Internship/
-├── data/             # Raw and cleaned datasets (CSV)
-├── notebooks/        # Jupyter notebooks (EDA, experiments)
-├── src/              # Reusable Python scripts
-├── reports/          # PDF/Markdown reports of findings
-├── images/           # Saved plots and screenshots
-├── models/           # Trained models (later tasks)
-├── requirements.txt  # Python dependencies
-├── README.md
-└── .gitignore
+├── README.md            # This file: overview and index of tasks
+├── requirements.txt     # Python libraries for all tasks
+├── .gitignore           # Files Git skips (virtual environment, caches)
+├── .gitattributes       # Treats PDFs, images and zips as binary
+├── venv_AIMLIntern/     # Virtual environment (local only, not on GitHub)
+│
+├── task1/               # One folder per task
+│   ├── README.md        # Task summary, how to run, key findings
+│   ├── TaskN_Brief.pdf  # The task brief
+│   ├── data/            # Datasets: raw/ holds originals, cleaned files sit beside it
+│   ├── notebooks/       # Jupyter notebooks for analysis
+│   ├── src/             # Reusable Python scripts
+│   ├── images/          # Saved charts
+│   ├── reports/         # Final documents (PDF reports)
+│   └── models/          # Trained models (from Task 2 on)
+│
+└── task2/ …             # Later tasks follow the same layout
 ```
+
+Every task folder uses the same layout, so the files are easy to find in any task.
+
+## Conventions
+
+- **Raw data is never edited.** Cleaning steps always write a new file.
+- **Paths are relative** (e.g. `../data/...` from a notebook), so the project runs on any computer.
+- **Notebooks are for exploring. Scripts in `src/` are for repeatable steps.**
+- **When a task builds on an earlier one**, it reads that task's cleaned data from its folder (e.g. `../../task1/data/student_performance_clean.csv`) and doesn't copy it.
+- **Each submitted task is tagged in Git** (`task-1`, `task-2`, …) so the exact submitted version can always be found.
 
 ## Setup
 
+Requires Python 3.12 or later and Git.
+
 ```bash
-python -m venv venv
-venv\Scripts\activate        # Windows
-source venv/bin/activate     # Linux/macOS
+git clone <repository-url>
+cd AI-ML-Internship
+
+python -m venv venv_AIMLIntern
+venv_AIMLIntern\Scripts\activate          # Windows
+source venv_AIMLIntern/bin/activate       # Linux/macOS
+
 pip install -r requirements.txt
 jupyter notebook
 ```
 
-## Dataset
+## Tools
 
-**UCI Student Performance – Portuguese course** (`data/raw/student-por.csv`): 649 students, 33 features.
-Grades G1, G2 and G3 (final) are on a 0–20 scale.
-Source: P. Cortez & A. Silva (2008), UCI Machine Learning Repository.
-
-- Raw data: `data/raw/student-por.csv`
-- Cleaned data: `data/student_performance_clean.csv`
-
-## Notebook
-
-[`notebooks/student_performance_eda.ipynb`](notebooks/student_performance_eda.ipynb) covers loading, exploring and cleaning the data, descriptive statistics, visualizations and key findings. The charts are saved in `images/`.
-
-### Iris (Part G – advanced challenge)
-
-[`notebooks/iris_eda.ipynb`](notebooks/iris_eda.ipynb) contains the full EDA of the Iris dataset (`data/iris.csv`; cleaned copy in `data/iris_clean.csv`). The charts are saved in `images/iris/`.
-
-## Report
-
-[`reports/Task1_EDA_Report.pdf`](reports/Task1_EDA_Report.pdf) summarises the EDA findings for both datasets.
-To rebuild it after re-running the notebooks:
-
-```bash
-python src/build_report.py
-```
+Python · NumPy · Pandas · Matplotlib · Seaborn · Jupyter · ReportLab · Git · VS Code

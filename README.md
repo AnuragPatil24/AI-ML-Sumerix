@@ -12,7 +12,7 @@ Work for the Artificial Intelligence & Machine Learning internship. Each task ha
 ## Repository structure
 
 ```
-AI-ML-Internship/
+AI-ML-Sumerix/
 ├── README.md            # This file: overview and index of tasks
 ├── requirements.txt     # Python libraries for all tasks
 ├── .gitignore           # Files Git skips (virtual environment, caches)

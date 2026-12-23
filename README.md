@@ -47,8 +47,8 @@ Every task folder uses the same layout, so the files are easy to find in any tas
 Requires Python 3.12 or later and Git.
 
 ```bash
-git clone <repository-url>
-cd AI-ML-Internship
+git clone https://github.com/AnuragPatil24/AI-ML-Sumerix.git
+cd AI-ML-Sumerix
 
 python -m venv venv_AIMLIntern
 venv_AIMLIntern\Scripts\activate          # Windows
